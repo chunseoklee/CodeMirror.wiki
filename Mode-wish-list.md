@@ -1,0 +1,10 @@
+Instead of opening issues for modes that you want, please write them down here.
+
+Note that the maintainer is *not* committing to adding any modes that he doesn't personally use, so there is no reason to expect any action to be taken on account of this list. If you really want a mode, you'll have to write it yourself.
+
+## Wish list
+
+ * Email message mode ([#887](https://github.com/marijnh/CodeMirror/issues/887)) from @marclaporte
+
+ * Sass and Stylus ([#653](https://github.com/marijnh/CodeMirror/issues/653)) from @skimberk1
+
