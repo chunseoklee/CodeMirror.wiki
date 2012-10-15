@@ -1,1 +1,3 @@
-Welcome to the CodeMirror wiki!
+Things on this wiki:
+
+* [[Mode wish list]]
