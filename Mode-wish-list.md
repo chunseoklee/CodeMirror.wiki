@@ -8,3 +8,5 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 
  * Sass and Stylus ([#653](https://github.com/marijnh/CodeMirror/issues/653)) from @skimberk1
 
+ * MetaData highlighting (using `def` and `keyword` styles ?) and folding at the beginning of Markdown
+
