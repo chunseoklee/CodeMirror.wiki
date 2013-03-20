@@ -10,6 +10,20 @@ Autocompletion and linting for XQuery code.
 
 A form of clever completion to efficiently write HTML & CSS.
 
+## Integration with other software
+
+### [deck.js-codemirror](https://github.com/iros/deck.js-codemirror)
+
+Integration with the `deck.js` slide deck system.
+
+### [codemirror-rails](https://github.com/fixlr/codemirror-rails)
+
+Ruby gem for adding CodeMirror to a Rails app.
+
+### [django-codemirror-widget](https://github.com/lambdalisue/django-codemirror-widget)
+
+Django integration.
+
 ## Interface
 
 ### [CodeMirror-ui](https://github.com/jagthedrummer/codemirror-ui)
