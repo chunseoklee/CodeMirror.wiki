@@ -6,7 +6,8 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 
  * Email message mode ([#887](https://github.com/marijnh/CodeMirror/issues/887)) from @marclaporte
 
- * Sass and Stylus ([#653](https://github.com/marijnh/CodeMirror/issues/653)) from @skimberk1
+ * Stylus ([#653](https://github.com/marijnh/CodeMirror/issues/653)) from @skimberk1
 
  * MetaData highlighting (using `def` and `keyword` styles ?) and folding at the beginning of Markdown
 
+ * Gherkin ([#1396](https://github.com/marijnh/CodeMirror/issues/1396)) from @alecslupu
