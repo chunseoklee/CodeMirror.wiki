@@ -4,6 +4,8 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 
 ## Wish list
 
+ * Prolog (from Sergio Castro)
+
  * Email message mode ([#887](https://github.com/marijnh/CodeMirror/issues/887)) from @marclaporte
 
  * Stylus ([#653](https://github.com/marijnh/CodeMirror/issues/653)) from @skimberk1
