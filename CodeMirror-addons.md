@@ -4,7 +4,13 @@ This is a list of useful CodeMirror-related code hosted in other places. Feel fr
 
 ### [CodeMirror-XQuery](https://github.com/angelozerr/CodeMirror-XQuery)
 
-Autocompletion and linting for XQuery code.
+**CodeMirror-XQuery** is an extension of CodeMirror to provide usefull features for 
+XQuery editor like ([XQuery syntax errors](https://github.com/angelozerr/CodeMirror-XQuery/wiki/Syntax-Errors), [XQuery Completion](https://github.com/angelozerr/CodeMirror-XQuery/wiki/Completion), etc). It provides too generic addon that you can use it with any mode like :  
+
+* [Remoting linting](https://github.com/angelozerr/CodeMirror-XQuery/wiki/Syntax-Errors) with Ajax jQuery.
+* [Status lint](https://github.com/angelozerr/CodeMirror-XQuery/wiki/Syntax-Errors).
+* [Completion with Templates](https://github.com/angelozerr/CodeMirror-XQuery/wiki/Completion-with-Templates).
+* [Code Folding](https://github.com/angelozerr/CodeMirror-XQuery/wiki/Code-Folding)
 
 ### [Emmet](http://emmet.io)
 
