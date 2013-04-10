@@ -13,3 +13,5 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
  * MetaData highlighting (using `def` and `keyword` styles ?) and folding at the beginning of Markdown
 
  * Gherkin ([#1396](https://github.com/marijnh/CodeMirror/issues/1396)) from @alecslupu
+
+ * BBCode from @jojaba
