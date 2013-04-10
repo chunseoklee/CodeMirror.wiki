@@ -9,7 +9,9 @@ XQuery editor like ([XQuery syntax errors](https://github.com/angelozerr/CodeMir
 
 * [Remoting linting](https://github.com/angelozerr/CodeMirror-XQuery/wiki/Syntax-Errors) with Ajax jQuery.
 * [Status lint](https://github.com/angelozerr/CodeMirror-XQuery/wiki/Syntax-Errors).
-* [Completion with Templates](https://github.com/angelozerr/CodeMirror-XQuery/wiki/Completion-with-Templates).
+* Advanced completion : 
+ * [Completion with Templates](https://github.com/angelozerr/CodeMirror-XQuery/wiki/Completion-with-Templates) like Eclipse completion template.
+ * [Context information](https://github.com/angelozerr/CodeMirror-XQuery/wiki/Completion-Context-Information) which displays in a popup contextual infopops information (description about the function,etc) that is related to the selected completion item.
 * [Code Folding](https://github.com/angelozerr/CodeMirror-XQuery/wiki/Code-Folding)
 
 ### [Emmet](http://emmet.io)
