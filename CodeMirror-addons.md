@@ -32,6 +32,8 @@ Ruby gem for adding CodeMirror to a Rails app.
 
 Django integration.
 
+### [CodeMirror for TinyMCE 4](http://www.avoid.org/codemirror-for-tinymce4/)
+
 ## Interface
 
 ### [CodeMirror-ui](https://github.com/jagthedrummer/codemirror-ui)
