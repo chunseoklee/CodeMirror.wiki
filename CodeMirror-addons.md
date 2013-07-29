@@ -18,6 +18,10 @@ XQuery editor like ([XQuery syntax errors](https://github.com/angelozerr/CodeMir
 
 A form of clever completion to efficiently write HTML & CSS.
 
+### [xsd2codemirror](http://q42jaap.github.io/xsd2codemirror/)
+
+Convert XSD XML schema to the format understood by CodeMirror's [XML completer](http://codemirror.net/demo/xmlcomplete.html).
+
 ## Integration with other software
 
 ### [deck.js-codemirror](https://github.com/iros/deck.js-codemirror)
