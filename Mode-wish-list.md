@@ -19,3 +19,5 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
  * PmWiki mode --- or at least any mode able to handle in a clean and meaningful way nested styles bold/italic/...
 
  * Dart mode
+
+ * DokuWiki mode
