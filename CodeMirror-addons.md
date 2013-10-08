@@ -24,7 +24,7 @@ Convert XSD XML schema to the format understood by CodeMirror's [XML completer](
 
 ## Integration with other software
 
-### [Crudzilla Web Application Builder](https://www.crudzilla.com)
+### [Crudzilla Web Application Builder](http://www.crudzilla.com)
 
 A browser based developer product that uses CodeMirror.
 
