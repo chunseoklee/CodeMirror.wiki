@@ -42,6 +42,8 @@ Django integration.
 
 ### [CodeMirror for TinyMCE 4](http://www.avoid.org/codemirror-for-tinymce4/)
 
+### [CodeMirror for CKEditor](https://github.com/w8tcha/CKEditor-CodeMirror-Plugin/)
+
 ### Tiki Wiki CMS Groupware
 
 Since Tiki 7.0: http://doc.tiki.org/Syntax+Highlighter
