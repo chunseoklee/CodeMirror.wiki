@@ -79,7 +79,7 @@ Skill level: medium - high
 
 Mentor: Yunchi Luo
 
-## Project: Improve vim mode fidelity to desktop VIM for existing commands and add new commands
+## Project: Improve VIM mode fidelity to desktop VIM for existing commands and add new commands
 
 The VIM keymap tries very hard to match behavior of desktop VIM, but
 due to the rapid pace of development and VIM being poorly documented
@@ -93,7 +93,7 @@ Skill level: medium
 
 Mentor: Yunchi Luo
 
-## Project: Implement an options system for the vim keymap
+## Project: Implement an options system for the VIM keymap
 
 Desktop VIM has a powerful script-based configuration system for
 customizing the editor. The VIM keymaps currently lacks any
@@ -113,7 +113,7 @@ Skill level: low - medium
 
 Mentor: Yunchi Luo
 
-## Project: Implement advanced text object support in the vim keymap
+## Project: Implement advanced text object support in the VIM keymap
 
 VIM allows the user to perform editing operations on higher level
 contexts such as words, sentences, paragraphs, and
@@ -132,7 +132,7 @@ Skill level: medium
 
 Mentor: Yunchi Luo
 
-## Project: Implement vim script support for the vim mode (chrome extension)
+## Project: Implement VIM script support for the VIM mode (chrome extension)
 
 VIM supports a scripting language called vim script that can be used
 to extend vim with new functionality. It would be great if the vim
