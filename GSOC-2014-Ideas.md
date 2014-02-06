@@ -103,6 +103,8 @@ would be to create a VIM mode option system that would support
 global, buffer-specific, and filetype specific options, and then
 continuing on to integrate VIM options for existing commands.
 
+This project has a good ramp up for someone less experienced with javascript or vim.
+
 Expected results: The user should be able to configure the vim keymap
 via ex mode or programmatically, and have options matching real VIM
 for existing commands.
