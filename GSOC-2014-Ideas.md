@@ -89,7 +89,7 @@ to pinpoint those cases (some are documented), and fix them.
 
 Expected results: 
 
-Skill level: Medium
+Skill level: medium
 
 Mentor: Yunchi Luo
 
