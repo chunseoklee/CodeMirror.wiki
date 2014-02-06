@@ -1,0 +1,151 @@
+CodeMirror is hoping to participate in the 2014 Google Summer of Code.
+These are ideas for projects that potential participants can tackle.
+
+# Bidirectional text support
+
+## Project: Fix cursor motion in line-wrapped right-to-left text
+
+CodeMirror knows which text is right-to-left, and its algorithm for
+knowing the relative placement of characters (used for things like
+cursor motion, and for finding the character that corresponds to a
+mouse click) takes this into account. But it currently assumes
+stretches of right-to-left text are inverted entirely, whereas on
+wrapped lines, the inversion is only per-line. Fixing this would be an
+important step towards full bidi text support.
+
+Expected results: In an editor with a long, wrapped line of Arabic or
+Hebrew text, when the `rtlMoveVisually` option is enabled, pressing the
+left arrow should cause the cursor to strictly move left-to-right,
+top-to-bottom.
+
+(Github: https://github.com/marijnh/CodeMirror/issues/1757)
+
+Skill level: medium - high
+
+Mentor: Marijn Haverbeke
+
+## Project: Add support for setting `direction: rtl` on some lines in
+   the editor.
+
+When writing in a right-to-left script, paragraphs are typically
+right-aligned. CodeMirror does not currently properly support
+right-aligning its content. Part of this project will also be about
+finding the right interface to support this. Experience with a
+right-to-left script is required for this project.
+
+Expected results: People writing Arabic or Hebrew feel at home in a
+CodeMirror editor. I unfortunately do not know enough about these
+scripts to precisely define what this entails.
+
+Skill level: medium
+
+Mentor: Marijn Haverbeke
+
+# IME support
+
+## Project: Better integration of IME
+
+Many scripts use multi-keystroke text input. CodeMirror supports this,
+but does not show the conventional underline under the text that's
+being composed. It is probably possible, using the composition-related
+events that the browser fires, to add this feature. A related project
+is to make composition and undo/redo work together better.
+
+Expected results: During composition, a fat underline appears under
+the group of characters that is being composed.
+
+Skill level: medium
+
+Mentor: Marijn Haverbeke
+
+(Github: https://github.com/marijnh/CodeMirror/issues/1513,
+         https://github.com/marijnh/CodeMirror/issues/1524)
+
+# VIM bindings
+
+## Project: Complete implementation of VIM macros
+
+VIM has powerful built in macro functionality (complex repeat), that
+allows the user to record any arbitrary series of keystrokes and
+replay them in any context. The keystrokes can also be modified as
+text, making it possible to create very complex macros. Currently, the
+VIM keymap in CodeMirror has partial support for this. Your task would
+be to bring this to full support for normal, visual, and insert modes.
+
+Expected results: VIM keymap would be able to support recording and
+replaying any key combination in visual and normal mode, as well as
+edits made in insert mode.
+
+Skill level: medium - high
+
+Mentor: Yunchi Luo
+
+## Project: Improve vim mode fidelity to desktop VIM for existing
+   commands and add new commands
+
+The VIM keymap tries very hard to match behavior of desktop VIM, but
+due to the rapid pace of development and VIM being poorly documented
+in some areas, behavior is not always consistent, as in the case of
+marks, text objects, multiple navigation commands. Your task would be
+to pinpoint those cases (some are documented), and fix them.
+
+Expected results: 
+
+Mentor: Yunchi Luo
+
+## Project: Implement an options system for the vim keymap
+
+Desktop VIM has a powerful script-based configuration system for
+customizing the editor. The VIM keymaps currently lacks any
+configuration system. CodeMirror has an option system but it is not
+directly usable, as it only supports global settings, but not buffer
+or filetype specific options. Your task would be to create a VIM mode
+specific option system, that would support global, buffer-specific,
+and filetype specific options.
+
+Expected results: The user should have an ex-mode interface for
+setting options in the editor. There should also be a programmatic
+API. Both methods should allow the client/user to set global,
+buffer-specific, and filetype specific options.
+
+Skill level: low - medium
+
+Mentor: Yunchi Luo
+
+## Project: Implement advanced text object support in the vim keymap
+
+VIM allows the user to perform editing operations on higher level
+contexts such as words, sentences, paragraphs, and
+programming-language specific contexts like quotes, code blocks, etc.
+The VIM keymap has some support for words and codeblocks, but the
+functionality is buggy and rather rudimentary. Your task would be to
+improve fidelity of text objects w.r.t real VIM, add support for
+repeat, and implement sentence, paragraph, and missing programming
+text objects.
+
+Expected results: All text objects should be repeatable by specifying
+a count. Word, sentence, paragraph, section, and code block objects
+should all behave as in real VIM
+
+Skill level: medium
+
+Mentor: Yunchi Luo
+
+## Project: Implement vim script support for the vim mode (chrome
+   extension)
+
+VIM supports a scripting language called vim script that can be used
+to extend vim with new functionality. It would be great if the vim
+mode could support the same language. This is an ambitious goal. You
+would start with implementing a chrome extension that is able to load
+vim script from a website. The chrome extension would then parse the
+script and call API methods on CodeMirror, which you may also have to
+implement.
+
+Expected results: Be able to load vim script from an arbitrary
+website. Should at least be able to be parse :set commands for
+configuring the editor, ignore unrecognized commands, support
+functions and simple conditionals like if/else and setting variables.
+Bonus for implementing additional functionality.
+
+Skill level: high
