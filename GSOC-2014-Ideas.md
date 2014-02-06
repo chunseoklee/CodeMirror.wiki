@@ -75,7 +75,7 @@ Expected results: VIM keymap would be able to support recording and
 replaying any key combination in visual and normal mode, as well as
 edits made in insert mode.
 
-Skill level: high
+Skill level: medium - high
 
 Mentor: Yunchi Luo
 
