@@ -75,7 +75,7 @@ Expected results: VIM keymap would be able to support recording and
 replaying any key combination in visual and normal mode, as well as
 edits made in insert mode.
 
-Skill level: medium - high
+Skill level: high
 
 Mentor: Yunchi Luo
 
@@ -88,6 +88,8 @@ marks, text objects, multiple navigation commands. Your task would be
 to pinpoint those cases (some are documented), and fix them.
 
 Expected results: 
+
+Skill level: Medium
 
 Mentor: Yunchi Luo
 
