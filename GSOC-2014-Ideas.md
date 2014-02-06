@@ -24,8 +24,7 @@ Skill level: medium - high
 
 Mentor: Marijn Haverbeke
 
-## Project: Add support for setting `direction: rtl` on some lines in
-   the editor.
+## Project: Add support for setting `direction: rtl` on some lines in the editor.
 
 When writing in a right-to-left script, paragraphs are typically
 right-aligned. CodeMirror does not currently properly support
@@ -80,8 +79,7 @@ Skill level: medium - high
 
 Mentor: Yunchi Luo
 
-## Project: Improve vim mode fidelity to desktop VIM for existing
-   commands and add new commands
+## Project: Improve vim mode fidelity to desktop VIM for existing commands and add new commands
 
 The VIM keymap tries very hard to match behavior of desktop VIM, but
 due to the rapid pace of development and VIM being poorly documented
@@ -131,8 +129,7 @@ Skill level: medium
 
 Mentor: Yunchi Luo
 
-## Project: Implement vim script support for the vim mode (chrome
-   extension)
+## Project: Implement vim script support for the vim mode (chrome extension)
 
 VIM supports a scripting language called vim script that can be used
 to extend vim with new functionality. It would be great if the vim
