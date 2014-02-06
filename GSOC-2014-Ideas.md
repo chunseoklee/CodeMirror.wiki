@@ -97,16 +97,15 @@ Mentor: Yunchi Luo
 
 Desktop VIM has a powerful script-based configuration system for
 customizing the editor. The VIM keymaps currently lacks any
-configuration system. CodeMirror has an option system but it is not
-directly usable, as it only supports global settings, but not buffer
-or filetype specific options. Your task would be to create a VIM mode
-specific option system, that would support global, buffer-specific,
-and filetype specific options.
+configuration system. CodeMirror has an option system that supports only
+global settings, but not buffer or filetype specific options. Your task 
+would be to create a VIM mode option system that would support
+global, buffer-specific, and filetype specific options, and then
+continuing on to integrate VIM options for existing commands.
 
-Expected results: The user should have an ex-mode interface for
-setting options in the editor. There should also be a programmatic
-API. Both methods should allow the client/user to set global,
-buffer-specific, and filetype specific options.
+Expected results: The user should be able to configure the vim keymap
+via ex mode or programmatically, and have options matching real VIM
+for existing commands.
 
 Skill level: low - medium
 
