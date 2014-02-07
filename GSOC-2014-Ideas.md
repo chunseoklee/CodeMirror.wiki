@@ -77,21 +77,7 @@ edits made in insert mode.
 
 Skill level: medium - high
 
-Mentor: Yunchi Luo
-
-## Project: Improve VIM mode fidelity to desktop VIM for existing commands and add new commands
-
-The VIM keymap tries very hard to match behavior of desktop VIM, but
-due to the rapid pace of development and VIM being poorly documented
-in some areas, behavior is not always consistent, as in the case of
-marks, text objects, multiple navigation commands. Your task would be
-to pinpoint those cases (some are documented), and fix them.
-
-Expected results: 
-
-Skill level: medium
-
-Mentor: Yunchi Luo
+Mentor: Yunchi Luo, Travis Heppe
 
 ## Project: Implement an options system for the VIM keymap
 
@@ -111,7 +97,7 @@ for existing commands.
 
 Skill level: low - medium
 
-Mentor: Yunchi Luo
+Mentor: Yunchi Luo, Travis Heppe
 
 ## Project: Implement advanced text object support in the VIM keymap
 
@@ -130,7 +116,7 @@ should all behave as in real VIM
 
 Skill level: medium
 
-Mentor: Yunchi Luo
+Mentor: Yunchi Luo, Travis Heppe
 
 ## Project: Implement VIM script support in VIM mode (Chrome extensions)
 
