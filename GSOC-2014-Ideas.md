@@ -79,6 +79,25 @@ Skill level: medium - high
 
 Mentor: Yunchi Luo, Travis Heppe
 
+## Project: Implement advanced text object support in the VIM keymap
+
+VIM allows the user to perform editing operations on higher level
+contexts such as words, sentences, paragraphs, and
+programming-language specific contexts like quotes, code blocks, etc.
+The VIM keymap has some support for words and codeblocks, but the
+functionality is buggy and rather rudimentary. Your task would be to
+improve fidelity of text objects w.r.t real VIM, add support for
+repeat, and implement sentence, paragraph, and missing programming
+text objects.
+
+Expected results: All text objects should be repeatable by specifying
+a count. Word, sentence, paragraph, section, and code block objects
+should all behave as in real VIM
+
+Skill level: medium
+
+Mentor: Yunchi Luo, Travis Heppe
+
 ## Project: Implement an options system for the VIM keymap
 
 Desktop VIM has a powerful script-based configuration system for
@@ -96,25 +115,6 @@ via ex mode or programmatically, and have options matching real VIM
 for existing commands.
 
 Skill level: low - medium
-
-Mentor: Yunchi Luo, Travis Heppe
-
-## Project: Implement advanced text object support in the VIM keymap
-
-VIM allows the user to perform editing operations on higher level
-contexts such as words, sentences, paragraphs, and
-programming-language specific contexts like quotes, code blocks, etc.
-The VIM keymap has some support for words and codeblocks, but the
-functionality is buggy and rather rudimentary. Your task would be to
-improve fidelity of text objects w.r.t real VIM, add support for
-repeat, and implement sentence, paragraph, and missing programming
-text objects.
-
-Expected results: All text objects should be repeatable by specifying
-a count. Word, sentence, paragraph, section, and code block objects
-should all behave as in real VIM
-
-Skill level: medium
 
 Mentor: Yunchi Luo, Travis Heppe
 
