@@ -139,3 +139,5 @@ VIM supports a scripting language called vim script that can be used to extend v
 Expected results: Be able to load a very basic vim script. Should at least be able to be parse two :set commands for configuring the editor as a proof of concept. Once that is done, a good next step would be to implement the "source" command, which would take as an argument an arbitrary URL instead of a file (as it would in real VIM).  Delivering these initial commands to the CodeMirror API will be the kernel around which we start implementing more and more of vim script, with the end goal being full compliance. Bonus for implementing additional functionality.
 
 Skill level: medium
+
+Mentor: Yunchi Luo, Travis Heppe
