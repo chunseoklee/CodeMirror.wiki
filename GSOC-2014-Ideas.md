@@ -62,22 +62,51 @@ Mentor: Marijn Haverbeke
 
 # VIM bindings
 
-## Project: Complete implementation of VIM macros
+## Project: Implement VIM script support in VIM mode (Chrome extensions)
 
-VIM has powerful built in macro functionality (complex repeat), that
-allows the user to record any arbitrary series of keystrokes and
-replay them in any context. The keystrokes can also be modified as
-text, making it possible to create very complex macros. Currently, the
-VIM keymap in CodeMirror has partial support for this. Your task would
-be to bring this to full support for normal, visual, and insert modes.
+VIM supports a scripting language called vim script that can be used to extend vim with new functionality. VIM users typically have a .vimrc that contains vimscript customizations, and not being able to load such customizations is a big limitation for the current CodeMirror keymap.  It would be great if the vim mode could support the same language, so that the effort people have made to develop such scripts for real VIM can eventually be leveraged in CodeMirror.  You would start with implementing a chrome extension that is able to store a vim script in local data using the chrome storage API. The chrome extension would then parse the script and call API methods on CodeMirror, which you may also have to implement.
 
-Expected results: VIM keymap would be able to support recording and
-replaying any key combination in visual and normal mode, as well as
-edits made in insert mode.
+Expected results: Be able to load a very basic vim script. Should at least be able to be parse two :set commands for configuring the editor as a proof of concept. Once that is done, a good next step would be to implement the "source" command, which would take as an argument an arbitrary URL instead of a file (as it would in real VIM).  Delivering these initial commands to the CodeMirror API will be the kernel around which we start implementing more and more of vim script, with the end goal being full compliance. Bonus for implementing additional functionality.
 
-Skill level: medium - high
+Skill level: medium
 
 Mentor: Yunchi Luo, Travis Heppe
+
+## Project: Implement an options system for the VIM keymap
+
+Desktop VIM has a powerful script-based configuration system for
+customizing the editor. The VIM keymaps currently lacks any
+configuration system. CodeMirror has an option system that supports only
+global settings, but not buffer or filetype specific options. Your task
+would be to create a VIM mode option system that would support
+global, buffer-specific, and filetype specific options, and then
+continuing on to integrate VIM options for existing commands.
+
+This project has a good ramp up for someone less experienced with javascript or vim.
+
+Expected results: The user should be able to configure the vim keymap
+via ex mode or programmatically, and have options matching real VIM
+for existing commands.
+
+Skill level: low - medium
+
+Mentor: Yunchi Luo, Travis Heppe
+
+## Project: Visual mode rewrite
+
+VIM supports a visual mode where the user can select text and perform operations on the entire block of text. CodeMirror's VIM implementation has support for visual mode, but it's behavior is either wrong or buggy for many actions. It also lacks support for blockwise visual mode.
+
+Expected results: Keys that map to existing normal mode commands that have insert mode versions should work as in real VIM. Ctrl-V should put VIM into blockwise visual mode, and commands should operate on the selected range.
+
+Skill level: medium
+
+Mentor: Yunchi Luo, Travis Heppe
+
+## Project: Ex command and search history
+
+VIM maintains a history of previously used searches and ex commands that the user can display with `:his` or navigate by pressing the up arrow. The student would implement history in CodeMirror's VIM keymap.
+
+Expected results: Pressing up in the search or ex prompt should populate the prompt with the previous search or ex command. The last search/command should be saved in their respective registers and be repeatable.
 
 ## Project: Implement advanced text object support in the VIM keymap
 
@@ -93,36 +122,6 @@ text objects.
 Expected results: All text objects should be repeatable by specifying
 a count. Word, sentence, paragraph, section, and code block objects
 should all behave as in real VIM
-
-Skill level: medium
-
-Mentor: Yunchi Luo, Travis Heppe
-
-## Project: Implement an options system for the VIM keymap
-
-Desktop VIM has a powerful script-based configuration system for
-customizing the editor. The VIM keymaps currently lacks any
-configuration system. CodeMirror has an option system that supports only
-global settings, but not buffer or filetype specific options. Your task 
-would be to create a VIM mode option system that would support
-global, buffer-specific, and filetype specific options, and then
-continuing on to integrate VIM options for existing commands.
-
-This project has a good ramp up for someone less experienced with javascript or vim.
-
-Expected results: The user should be able to configure the vim keymap
-via ex mode or programmatically, and have options matching real VIM
-for existing commands.
-
-Skill level: low - medium
-
-Mentor: Yunchi Luo, Travis Heppe
-
-## Project: Implement VIM script support in VIM mode (Chrome extensions)
-
-VIM supports a scripting language called vim script that can be used to extend vim with new functionality. VIM users typically have a .vimrc that contains vimscript customizations, and not being able to load such customizations is a big limitation for the current CodeMirror keymap.  It would be great if the vim mode could support the same language, so that the effort people have made to develop such scripts for real VIM can eventually be leveraged in CodeMirror.  You would start with implementing a chrome extension that is able to store a vim script in local data using the chrome storage API. The chrome extension would then parse the script and call API methods on CodeMirror, which you may also have to implement.
-
-Expected results: Be able to load a very basic vim script. Should at least be able to be parse two :set commands for configuring the editor as a proof of concept. Once that is done, a good next step would be to implement the "source" command, which would take as an argument an arbitrary URL instead of a file (as it would in real VIM).  Delivering these initial commands to the CodeMirror API will be the kernel around which we start implementing more and more of vim script, with the end goal being full compliance. Bonus for implementing additional functionality.
 
 Skill level: medium
 
