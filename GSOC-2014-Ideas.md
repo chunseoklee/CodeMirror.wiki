@@ -60,6 +60,14 @@ Mentor: Marijn Haverbeke
 (Github: https://github.com/marijnh/CodeMirror/issues/1513,
          https://github.com/marijnh/CodeMirror/issues/1524)
 
+# Sublime Text bindings
+
+There is a rough set of Sublime Text-style keybindings for CodeMirror in the version 4 branch (http://codemirror.net/4/demo/sublime.html). We will need an experienced Sublime Text user to complete them, and fix the existing ones that don't properly follow ST's (occasionally odd) behavior.
+
+Skill level: medium
+
+Mentor: Marijn Haverbeke
+
 # VIM bindings
 
 Due to the modular and orthogonal nature of the vim bindings, most of the ideas listed here should take only several days to a few weeks to implement. Students are encouraged to expand upon the ideas, or better, to propose their own projects. Students can also choose to combine the smaller projects.
