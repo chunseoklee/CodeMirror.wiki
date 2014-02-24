@@ -97,7 +97,7 @@ This project has a good ramp up for someone less experienced with javascript or 
 Expected results: The user should be able to configure the vim keymap
 via ex mode or programmatically, and have options matching real VIM
 for existing commands. The most commonly options that can be modified using `set` in
-vim should be configurable using the options system.
+vim should be configurable using the options system.  Suggestion: some subset of ignorecase, expandtab, hlsearch, paste, readonly and/or tabstop.
 
 Skill level: low - medium
 
