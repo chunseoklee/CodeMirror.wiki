@@ -62,7 +62,7 @@ Mentor: Marijn Haverbeke
 
 # VIM bindings
 
-## Project: Implement VIM script support in VIM mode (Chrome extensions)
+## Medium Project: Implement VIM script support in VIM mode (Chrome extensions)
 
 VIM supports a scripting language called vim script that can be used to extend vim with new functionality. VIM users typically have a .vimrc that contains vimscript customizations, and not being able to load such customizations is a big limitation for the current CodeMirror keymap.  It would be great if the vim mode could support the same language, so that the effort people have made to develop such scripts for real VIM can eventually be leveraged in CodeMirror.  You would start with implementing a chrome extension that is able to store a vim script in local data using the chrome storage API. The chrome extension would then parse the script and call API methods on CodeMirror, which you may also have to implement.
 
@@ -72,7 +72,7 @@ Skill level: medium
 
 Mentor: Yunchi Luo, Travis Heppe
 
-## Project: Implement an options system for the VIM keymap
+## Small Project: Implement an options system for the VIM keymap
 
 Desktop VIM has a powerful script-based configuration system for
 customizing the editor. The VIM keymaps currently lacks any
@@ -92,7 +92,7 @@ Skill level: low - medium
 
 Mentor: Yunchi Luo, Travis Heppe
 
-## Project: Visual mode rewrite
+## Small Project: Visual mode rewrite
 
 VIM supports a visual mode where the user can select text and perform operations on the entire block of text. CodeMirror's VIM implementation has support for visual mode, but it's behavior is either wrong or buggy for many actions. It also lacks support for blockwise visual mode.
 
@@ -102,7 +102,7 @@ Skill level: medium
 
 Mentor: Yunchi Luo, Travis Heppe
 
-## Project: Ex command and search history
+## Small Project: Ex command and search history
 
 VIM maintains a history of previously used searches and ex commands that the user can display with `:his` or navigate by pressing the up arrow. The student would implement history in CodeMirror's VIM keymap.
 
@@ -112,7 +112,7 @@ Skill level: low
 
 Mentor: Yunchi Luo, Travis Heppe
 
-## Project: Implement advanced text object support in the VIM keymap
+## Small Project: Implement advanced text object support in the VIM keymap
 
 VIM allows the user to perform editing operations on higher level
 contexts such as words, sentences, paragraphs, and
