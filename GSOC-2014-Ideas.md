@@ -108,6 +108,10 @@ VIM maintains a history of previously used searches and ex commands that the use
 
 Expected results: Pressing up in the search or ex prompt should populate the prompt with the previous search or ex command. The last search/command should be saved in their respective registers and be repeatable.
 
+Skill level: low
+
+Mentor: Yunchi Luo, Travis Heppe
+
 ## Project: Implement advanced text object support in the VIM keymap
 
 VIM allows the user to perform editing operations on higher level
