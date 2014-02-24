@@ -62,6 +62,8 @@ Mentor: Marijn Haverbeke
 
 # VIM bindings
 
+Due to the modular and orthogonal nature of the vim bindings, most of the ideas listed here should take only several days to a few weeks to implement. Students are encouraged to expand upon the ideas, or better, to propose their own projects. Students can also choose to combine the smaller projects.
+
 ## Medium Project: Implement VIM script support in VIM mode (Chrome extensions)
 
 VIM supports a scripting language called vim script that can be used to extend vim with new functionality. VIM users typically have a .vimrc that contains vimscript customizations, and not being able to load such customizations is a big limitation for the current CodeMirror keymap.  It would be great if the vim mode could support the same language, so that the effort people have made to develop such scripts for real VIM can eventually be leveraged in CodeMirror.  You would start with implementing a chrome extension that is able to store a vim script in local data using the chrome storage API. The chrome extension would then parse the script and call API methods on CodeMirror, which you may also have to implement.
@@ -72,7 +74,7 @@ Skill level: medium
 
 Mentor: Yunchi Luo, Travis Heppe
 
-## Small Project: Implement an options system for the VIM keymap
+## Medium Project: Implement an options system for the VIM keymap
 
 Desktop VIM has a powerful script-based configuration system for
 customizing the editor. The VIM keymaps currently lacks any
@@ -86,7 +88,8 @@ This project has a good ramp up for someone less experienced with javascript or 
 
 Expected results: The user should be able to configure the vim keymap
 via ex mode or programmatically, and have options matching real VIM
-for existing commands.
+for existing commands. The most commonly options that can be modified using `set` in
+vim should be configurable using the options system.
 
 Skill level: low - medium
 
