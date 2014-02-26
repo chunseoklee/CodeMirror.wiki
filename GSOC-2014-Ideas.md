@@ -72,15 +72,6 @@ Mentor: Marijn Haverbeke
 
 Due to the modular and orthogonal nature of the vim bindings, most of the ideas listed here should take only several days to a few weeks to implement. Students are encouraged to expand upon the ideas, or better, to propose their own projects. Students can also choose to combine the smaller projects.
 
-## Medium Project: Implement VIM script support in VIM mode (Chrome extensions)
-
-VIM supports a scripting language called vim script that can be used to extend vim with new functionality. VIM users typically have a .vimrc that contains vimscript customizations, and not being able to load such customizations is a big limitation for the current CodeMirror keymap.  It would be great if the vim mode could support the same language, so that the effort people have made to develop such scripts for real VIM can eventually be leveraged in CodeMirror.  You would start with implementing a chrome extension that is able to store a vim script in local data using the chrome storage API. The chrome extension would then parse the script and call API methods on CodeMirror, which you may also have to implement.
-
-Expected results: Be able to load a very basic vim script. Should at least be able to be parse two :set commands for configuring the editor as a proof of concept. Once that is done, a good next step would be to implement the "source" command, which would take as an argument an arbitrary URL instead of a file (as it would in real VIM).  Delivering these initial commands to the CodeMirror API will be the kernel around which we start implementing more and more of vim script, with the end goal being full compliance. Bonus for implementing additional functionality.
-
-Skill level: medium
-
-Mentor: Yunchi Luo, Travis Heppe
 
 ## Medium Project: Implement an options system for the VIM keymap
 
@@ -92,14 +83,11 @@ would be to create a VIM mode option system that would support
 global, buffer-specific, and filetype specific options, and then
 continuing on to integrate VIM options for existing commands.
 
-This project has a good ramp up for someone less experienced with javascript or vim.
+This project has a good ramp up for someone less experienced with javascript or vim, as well as some stretch goals that could challenge even more experienced hackers.
 
-Expected results: The user should be able to configure the vim keymap
-via ex mode or programmatically, and have options matching real VIM
-for existing commands. The most commonly options that can be modified using `set` in
-vim should be configurable using the options system.  In a quick survey of vi users, these are the commands that people seem to be relying on (in alphabetical order): autoindent, backspace, colorscheme, expandtab, formatoptions (c,r, and o), hlsearch, incsearch, ignorecase, paste, readonly, shiftwidth, showmatch, showmode, syntax, tabstop, textwidth.  The targets should be some subset of those.
+Expected results: The user should be able to configure the vim keymap via ex mode or programmatically, and have options matching real VIM for existing commands. The most commonly options that can be modified using `set` in vim should be configurable using the options system.  In a quick survey of vi users, these are the commands that people seem to be relying on (in alphabetical order): autoindent, backspace, colorscheme, expandtab, formatoptions (c,r, and o), hlsearch, incsearch, ignorecase, paste, readonly, shiftwidth, showmatch, showmode, syntax, tabstop, textwidth.  The targets should be some subset of those.
 
-Skill level: low - medium
+Skill level: low - high
 
 Mentor: Yunchi Luo, Travis Heppe
 
