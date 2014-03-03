@@ -72,6 +72,7 @@ Mentor: Marijn Haverbeke
 
 Due to the modular and orthogonal nature of the vim bindings, most of the ideas listed here should take only several days to a few weeks to implement. Students are encouraged to expand upon the ideas, or better, to propose their own projects. Students can also choose to combine the smaller projects.
 
+Below are some more concrete projects. You can also refer to the list of open issues for additional ideas. https://github.com/marijnh/CodeMirror/search?o=desc&q=%5Bvim%5D&s=updated&state=open&type=Issues
 
 ## Medium Project: Implement an options system for the VIM keymap
 
