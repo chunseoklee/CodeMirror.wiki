@@ -13,6 +13,7 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
  * MetaData highlighting (using `def` and `keyword` styles ?) and folding at the beginning of Markdown
 
  * BBCode from @jojaba
+    - +1 from @RadekHavelka
 
  * PmWiki mode --- or at least any mode able to handle in a clean and meaningful way nested styles bold/italic/...
 
