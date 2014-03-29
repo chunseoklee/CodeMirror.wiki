@@ -28,5 +28,6 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 
  * Dust JS
     - +1 @netic
+    - +1 @GlennGeenen
 
  * VHDL mode
