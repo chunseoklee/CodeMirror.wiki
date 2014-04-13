@@ -25,6 +25,7 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
     - +1 from @MatthewYork
     - +1 from @adfleshner
     - +1 @marcinkuzminski ios/osx development is huge !
+    - +1 from @lexi 
 
  * Dust JS
     - +1 @netic
