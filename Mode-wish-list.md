@@ -4,6 +4,8 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 
 ## Wish list
 
+ * Stata ([#2541] from @horvathb)
+
  * Prolog (from Sergio Castro)
 
  * Email message mode ([#887](https://github.com/marijnh/CodeMirror/issues/887)) from @marclaporte
