@@ -1,6 +1,6 @@
 Instead of opening issues for modes that you want, please write them down here.
 
-Note that the maintainer is *not* committing to adding any modes that he doesn't personally use, so there is no reason to expect any action to be taken on account of this list. If you really want a mode, you'll have to write it yourself.
+Note that the maintainer is *not* committing to adding any modes that he doesn't personally use, so there is no reason to expect any action to be taken on account of this list. If you really want a mode, you'll have to either write it yourself, or get it done on a free-lance basis (contact marijnh@gmail.com for that).
 
 ## Wish list
 
