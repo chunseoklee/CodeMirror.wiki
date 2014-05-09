@@ -4,7 +4,7 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 
 ## Wish list
 
- * Stata ([#2541] from @horvathb)
+ * Stata ([#2541](https://github.com/marijnh/CodeMirror/issues/2541) from @horvathb)
 
  * Prolog (from Sergio Castro)
 
