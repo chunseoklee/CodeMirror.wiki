@@ -54,6 +54,12 @@ Since Tiki 7.0: http://doc.tiki.org/Syntax+Highlighter
 
 Adds a button bar above a CodeMirror instance.
 
+## Linting
+
+### [asm.js-lint](https://github.com/brettz9/asm.js-lint)
+
+Provide asm.js linting to CodeMirror.
+
 ## Misc
 
 ### [CodeMirror-movie](http://emmet.io/blog/codemirror-movie/)
