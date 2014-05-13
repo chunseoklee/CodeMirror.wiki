@@ -65,3 +65,7 @@ Provide asm.js linting to CodeMirror.
 ### [CodeMirror-movie](http://emmet.io/blog/codemirror-movie/)
 
 Scripting CodeMirror for editing demos.
+
+### [ace2cm](https://github.com/espadrine/ace2cm)
+
+Convert Ace highlight rules to the CodeMirror format.
