@@ -4,6 +4,8 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 
 ## Wish list
 
+ * Hack ([#2756](https://github.com/marijnh/CodeMirror/issues/2756))
+
  * Swift ([#2605](https://github.com/marijnh/CodeMirror/issues/2605))
 
  * Literate Haskell ([#2544](https://github.com/marijnh/CodeMirror/issues/2544) from @robinp)
