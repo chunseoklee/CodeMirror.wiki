@@ -4,6 +4,8 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 
 ## Wish list
 
+ * Template Toolkit ([#2727](https://github.com/marijnh/CodeMirror/issues/2727))
+
  * Vimscript ([#2757](https://github.com/marijnh/CodeMirror/issues/2757))
 
  * Hack ([#2756](https://github.com/marijnh/CodeMirror/issues/2756))
