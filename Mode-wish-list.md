@@ -47,3 +47,5 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
  * VHDL mode
 
 * PowerShell
+    - +1 @bielawb
+  
