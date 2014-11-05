@@ -45,3 +45,5 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
     - +1 @GlennGeenen
 
  * VHDL mode
+
+* PowerShell
