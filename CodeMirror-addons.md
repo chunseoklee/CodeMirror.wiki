@@ -48,6 +48,10 @@ Django integration.
 
 Since Tiki 7.0: http://doc.tiki.org/Syntax+Highlighter
 
+### [QuatraTeX LaTeX IDE](https://tex.tetragy.com/node/1)
+
+Web-based project editing & management
+
 ## Interface
 
 ### [CodeMirror-ui](https://github.com/jagthedrummer/codemirror-ui)
