@@ -43,5 +43,5 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
     - +1 @bielawb
     - +1 @cdhunt
 
-* Freemarker @adityapatwa
+* Freemarker
   
