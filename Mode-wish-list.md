@@ -42,6 +42,7 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 * PowerShell
     - +1 @bielawb
     - +1 @cdhunt
+    - +1 @neiljpeterson
 
 * Freemarker
   
