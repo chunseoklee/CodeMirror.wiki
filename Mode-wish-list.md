@@ -4,6 +4,10 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 
 ## Wish list
 
+ * Regular expressions ([#3007](https://github.com/codemirror/CodeMirror/issues/3007))
+
+ * CFML ([#3006](https://github.com/codemirror/CodeMirror/issues/3006))
+
  * Template Toolkit ([#2727](https://github.com/marijnh/CodeMirror/issues/2727))
 
  * Vimscript ([#2757](https://github.com/marijnh/CodeMirror/issues/2757))
