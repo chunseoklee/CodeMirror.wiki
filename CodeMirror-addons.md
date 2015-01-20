@@ -52,6 +52,13 @@ Since Tiki 7.0: http://doc.tiki.org/Syntax+Highlighter
 
 Web-based project editing & management
 
+### [CodeMirror for PmWiki](http://www.pmwiki.org/wiki/Cookbook/CodeMirror)
+
+The recipe provides the CodeMirror JavaScript text editor component to PmWiki, enabling both:
+
+ - An enhanced page editing experience with pmwiki syntax highlighting, line numbers and line wrapping,
+ - A generic syntax highlighting renderer for your source code excerpts. 
+
 ## Interface
 
 ### [CodeMirror-ui](https://github.com/jagthedrummer/codemirror-ui)
