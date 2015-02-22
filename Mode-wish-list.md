@@ -43,7 +43,7 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 
  * VHDL mode
 
-* PowerShell
+* PowerShell ([fork this](https://github.com/VapidWorx/powershell-cm-mode))
     - +1 @bielawb
     - +1 @cdhunt
     - +1 @neiljpeterson
