@@ -73,6 +73,10 @@ Provide asm.js linting to CodeMirror.
 
 ## Misc
 
+### [CodeMirror-themes](http://mkaminsky11.github.io/codemirror-themes/)
+
+An web interface for making CodeMirror themes.
+
 ### [CodeMirror-movie](http://emmet.io/blog/codemirror-movie/)
 
 Scripting CodeMirror for editing demos.
