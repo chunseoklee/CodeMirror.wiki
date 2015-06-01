@@ -4,6 +4,8 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 
 ## Wish list
 
+ * Twig ([#3292](https://github.com/codemirror/CodeMirror/issues/3292))
+
  * Regular expressions ([#3007](https://github.com/codemirror/CodeMirror/issues/3007))
 
  * CFML ([#3006](https://github.com/codemirror/CodeMirror/issues/3006))
