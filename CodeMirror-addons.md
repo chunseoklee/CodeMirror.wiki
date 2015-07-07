@@ -24,6 +24,10 @@ Convert XSD XML schema to the format understood by CodeMirror's [XML completer](
 
 ## Integration with other software
 
+### [CodeYourCloud](https://codeyourcloud.com/about)
+
+An in-browser code editor for Google Drive. Uses CodeMirror for the editor itself.
+
 ### [Crudzilla Web Application Builder](http://www.crudzilla.com)
 
 A browser based developer product that uses CodeMirror.
