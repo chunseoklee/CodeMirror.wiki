@@ -58,4 +58,5 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 * Elixir
 
 * PHP Data Objects
-  
+
+* LLVM IR Assembly (from @regular)  
