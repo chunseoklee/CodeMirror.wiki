@@ -52,10 +52,6 @@ Django integration.
 
 Since Tiki 7.0: http://doc.tiki.org/Syntax+Highlighter
 
-### [QuatraTeX LaTeX IDE](https://tex.tetragy.com/node/1)
-
-Web-based project editing & management
-
 ### [CodeMirror for PmWiki](http://www.pmwiki.org/wiki/Cookbook/CodeMirror)
 
 The recipe provides the CodeMirror JavaScript text editor component to PmWiki, enabling both:
