@@ -48,6 +48,9 @@ Django integration.
 
 ### [CodeMirror for CKEditor](https://github.com/w8tcha/CKEditor-CodeMirror-Plugin/)
 
+### [Magento Advanced HTML Editor](http://www.magentocommerce.com/magento-connect/advanced-html-editor.html)
+A Magento extension that leverages CodeMirror (and most of the available addons) to provide a powerful source editor with IDE-like features that'll make it much easier to write clean markup for CMS pages, static blocks and email templates.
+
 ### Tiki Wiki CMS Groupware
 
 Since Tiki 7.0: http://doc.tiki.org/Syntax+Highlighter
