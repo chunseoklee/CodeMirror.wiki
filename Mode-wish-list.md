@@ -56,6 +56,8 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 
 * Elixir
 
+* Apache directives (.htaccess) 
+
 * PHP Data Objects
 
 * LLVM IR Assembly ([grammar](https://github.com/amishne/llvm-ir-editor/blob/master/com.intel.llvm.ireditor/src/com/intel/llvm/ireditor/LLVM_IR.xtext)) (from @regular)  
