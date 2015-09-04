@@ -63,3 +63,4 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 * LLVM IR Assembly ([grammar](https://github.com/amishne/llvm-ir-editor/blob/master/com.intel.llvm.ireditor/src/com/intel/llvm/ireditor/LLVM_IR.xtext)) (from @regular)  
 
 * QML (Qt Meta-Object Language) 
+    - +1 @Ilyatk
