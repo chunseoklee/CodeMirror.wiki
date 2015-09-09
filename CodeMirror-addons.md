@@ -65,6 +65,10 @@ The recipe provides the CodeMirror JavaScript text editor component to PmWiki, e
 
 ## Interface
 
+### [SimpleMDE](https://github.com/NextStepWebs/simplemde-markdown-editor)
+
+Markdown editor using CodeMirror with toolbar buttons, autosave, spellcheck, preview mode, etc added.
+
 ### [CodeMirror-ui](https://github.com/jagthedrummer/codemirror-ui)
 
 Adds a button bar above a CodeMirror instance.
