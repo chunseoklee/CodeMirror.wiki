@@ -8,7 +8,6 @@ This is a list of useful CodeMirror-related code hosted in other places. Feel fr
 XQuery editor like ([XQuery syntax errors](https://github.com/angelozerr/CodeMirror-XQuery/wiki/Syntax-Errors), [XQuery Completion](https://github.com/angelozerr/CodeMirror-XQuery/wiki/Completion), etc). It provides too generic addon that you can use it with any mode like :  
 
 * [Remoting linting](https://github.com/angelozerr/CodeMirror-XQuery/wiki/Syntax-Errors) with Ajax jQuery.
-* [QuatraTeX](https://tex.tetragy.com/node/1) - a web-based collaborative LaTeX editor/compiler featuring file uploads, group permissions, and diff.
 * [Status lint](https://github.com/angelozerr/CodeMirror-XQuery/wiki/Syntax-Errors).
 * Advanced completion : 
  * [Completion with Templates](https://github.com/angelozerr/CodeMirror-XQuery/wiki/Completion-with-Templates) like Eclipse completion template.
@@ -24,6 +23,10 @@ A form of clever completion to efficiently write HTML & CSS.
 Convert XSD XML schema to the format understood by CodeMirror's [XML completer](http://codemirror.net/demo/xmlcomplete.html).
 
 ## Integration with other software
+
+### [QuatraTeX](https://tex.tetragy.com/node/1) 
+
+a web-based collaborative LaTeX editor/compiler featuring file uploads, group permissions, and diff.
 
 ### [CodeYourCloud](https://codeyourcloud.com/about)
 
