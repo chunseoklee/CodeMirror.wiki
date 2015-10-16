@@ -82,6 +82,9 @@ Adds a button bar above a CodeMirror instance.
 
 Provide asm.js linting to CodeMirror.
 
+### [codemirror-gherkin-linter](https://github.com/wimpheling/codemirror-gherkin-linter)
+
+Provide gherkin linting to CodeMirror.
 ## Misc
 
 ### [CodeMirror-themes](http://mkaminsky11.github.io/codemirror-themes/)
