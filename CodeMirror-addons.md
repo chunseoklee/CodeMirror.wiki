@@ -22,6 +22,20 @@ A form of clever completion to efficiently write HTML & CSS.
 
 Convert XSD XML schema to the format understood by CodeMirror's [XML completer](http://codemirror.net/demo/xmlcomplete.html).
 
+## Highlighting / Extra Modes
+
+### [codemirror-grammar](https://github.com/foo123/codemirror-grammar) 
+
+Transform a grammar-specification in `JSON` format into a CodeMirror syntax-highlight parser (mode).
+
+* A `Grammar` can extend other `Grammars` (arbitrary `variations` and `dialects` can be handled easily)
+* `Grammar` includes: `Style Model`, `Lex Model` and `Syntax Model` (optional)
+* `Grammar` specification can be minimal
+* `Grammar.Syntax Model` can support **lint-like syntax-annotation** functionality to detect possible syntax errors and display appropriate (user-defined) error messages
+* `Grammar.Syntax Model` can be specified using [`PEG`](https://en.wikipedia.org/wiki/Parsing_expression_grammar)-like notation or [`BNF`](https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_Form)-like notation
+* Generated highlight modes can support **toggle comments** and **keyword autocompletion** functionality if defined in the grammar
+
+
 ## Integration with other software
 
 ### [QuatraTeX](https://tex.tetragy.com/node/1) 
